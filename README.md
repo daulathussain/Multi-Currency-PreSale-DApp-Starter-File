@@ -12,7 +12,7 @@ Kindly follow the following Instructions to run the project in your system and i
 
 #### Setup Video
 
-- [Final Code Setup video]()
+- [Final Code Setup video](https://youtu.be/_uxcP6uu8V8?si=MymEagFBg7XcpqId)
 
 In this tutorial, we’ll build and deploy a Multi-Currency PreSale DApp from scratch using Solidity, Next.js, and Wagmi Provider. 🌐💻
 You’ll learn how to:
